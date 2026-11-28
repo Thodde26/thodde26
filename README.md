@@ -26,8 +26,8 @@ Ich entwickle eigenständige, schlanke Web-Software ohne aufgeblähte Frameworks
 ![PHP](https://img.shields.io/badge/PHP-8.1%2B-777BB4?style=flat-square&logo=php&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-PDO-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-Semantisch-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-Grid%20%26%20Tokens-1572B6?style=flat-square&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-Vanilla%20ES6-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![CSS3](https://img.shields.io/badge/CSS3-Grid%20%26%20Tokens-1572B6?style=flat-square&logo=css&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-Vanilla%20ES6-F7DF1E?style=flat-square&logo=javascript&logoColor=F7DF1E)
 ![C#](https://img.shields.io/badge/C%23-Modding%20%26%20Tools-512BD4?style=flat-square&logo=dotnet&logoColor=white)
 
 - **100 % Lokal & DSGVO-konform:** Keine Google Fonts, keine Tracking-CDNs, keine unnötigen Abhängigkeiten.
